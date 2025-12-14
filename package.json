@@ -1,0 +1,25 @@
+{
+  "name": "email-notification-service",
+  "module": "index.js",
+  "scripts": {
+    "dev": "bun --watch index.js"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.3",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.9.1",
+    "node-cron": "^4.2.1",
+    "node-imap": "^0.9.6",
+    "ollama": "^0.6.3",
+    "openai": "^6.10.0"
+  }
+}
